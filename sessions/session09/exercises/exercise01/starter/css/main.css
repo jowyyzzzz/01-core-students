@@ -1,0 +1,60 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.device {
+  display: none;
+}
+
+.device img {
+  width: 150px;
+}
+
+.device h1 {
+  text-transform: uppercase;
+}
+
+/* phone */
+@media (max-width: 599px) {
+  body {
+    background-color: lightpink;
+  }
+  .device-phone {
+    display: block;
+  }
+}
+
+/* tablet */
+@media (min-width: 600px) and (max-width: 899px) {
+  body {
+    background-color: lightblue;
+  }
+  .device-tablet {
+    display: block;
+  }
+}
+
+/* laptop */
+@media (min-width: 900px) and (max-width: 1199px) {
+  body {
+    background-color: lightgreen;
+  }
+  .device-laptop {
+    display: block;
+  }
+}
+
+/* desktop */
+@media (min-width: 1200px) {
+  body {
+    background-color: khaki;
+  }
+  .device-desktop {
+    display: block;
+  }
+}
